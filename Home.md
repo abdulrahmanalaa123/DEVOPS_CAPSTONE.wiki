@@ -1,7 +1,8 @@
-# Welcome to the DEVOPS_CAPSTONE wiki!
+# 🧠 Welcome to the DEVOPS_CAPSTONE Wiki!
 
-## Project skeleton
+## 📁 Project Structure
 
+```
 DEVOPS_CAPSTONE/
 ├── terraform/
 │   ├── modules/
@@ -21,9 +22,9 @@ DEVOPS_CAPSTONE/
 │       ├── jenkins/
 │       └── vault/
 ├── ci/
-│   └── Jenkinsfile-p1
-|   └── Jenkinsfile-p2
+│   ├── Jenkinsfile-p1
+│   └── Jenkinsfile-p2
 └── docs/
-    └── architecture-diagram.png
+    ├── architecture-diagram.png
     └── screenshot.png
-
+```
